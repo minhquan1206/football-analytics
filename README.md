@@ -8,9 +8,9 @@ Pipeline Python (pandas, SQLite): làm sạch, kiểm tra khóa, tổng hợp v�
 - xG + xA mỗi 90 phút cao nhất (từ 1.800 phút): Ronaldo 2014 (1,53), Messi 2014 (1,43), Messi 2015 (1,42).
 
 ## Cách chạy
-1. Tải dữ liệu và đặt 7 file CSV vào `data_raw/`.
+1. Đặt 7 file CSV vào `data_raw/`.
 2. `python -m pip install pandas`
 3. Chạy lần lượt `fix_csv_encoding.py`, rồi `01_explore.py` đến `06_export.py`.
 
 ## Nguồn dữ liệu
-[Football Database trên Kaggle](https://www.kaggle.com/datasets/technika148/football-database)
+[Football Database](https://www.kaggle.com/datasets/technika148/football-database) của technika148 trên Kaggle.
